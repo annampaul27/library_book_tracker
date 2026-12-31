@@ -3,4 +3,4 @@ author = "James Clear"
 pages =320 
 available = True 
 borrower="Sam"
-print(title, author, pages, available)
+print(title, author, pages, available,borrower)
