@@ -1,3 +1,5 @@
 title = "Atomic Habits" 
-author = "James Clear" 
-available = True print(title, author, available)
+author = "James Clear"
+pages =320 
+available = True 
+print(title, author, pages, available)
